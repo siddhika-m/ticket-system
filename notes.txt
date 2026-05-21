@@ -1,0 +1,17 @@
+DBCC CHECKIDENT('databasename.dbo.tablename', RESEED, number)
+number jahan se shuru krna hai
+
+DELIMITER //
+
+CREATE TRIGGER update_timestamp 
+BEFORE UPDATE ON Ticket_details 
+FOR EACH ROW 
+BEGIN 
+    IF NEW.exit_time IS NULL THEN 
+        SET NEW.exit_time = NOW() + INTERVAL 2 HOUR; 
+    END IF; 
+END //
+
+DELIMITER ;
+
+

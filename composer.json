@@ -1,0 +1,17 @@
+{
+    "name": "siddhika/html",
+    "autoload": {
+        "psr-4": {
+            "Siddhika\\Html\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Siddhika",
+            "email": "siddhikamathur27@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
